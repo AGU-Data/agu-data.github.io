@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Open Science Pavilion
+title: Open Science Hub
 permalink: /OSDHD/
 feature-img: assets/img/pexels/OSDHD_3850x1138.jpg
 tags: [Open Science Pavilion, AGU25]
