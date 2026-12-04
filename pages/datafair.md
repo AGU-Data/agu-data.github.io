@@ -198,9 +198,9 @@ He'll show examples of map displays based on raster and vector data, including:
 
 
 **Open Science Hub Hours**<br>
-Monday, 15 December, 1:30-4:30pm<br>
-Tuesday, 16 December, 10am-4:30pm<br>
-Wednesday, 17 December, 10am-4:30pm<br>
-Thursday, 18 December, 10am-1pm
+Monday, 7 December, 1:30-4:30pm<br>
+Tuesday, 8 December, 10am-4:30pm<br>
+Wednesday, 9 December, 10am-4:30pm<br>
+Thursday, 10 December, 10am-1pm
 
 Contact [Brian Sedora](mailto:bsedora@agu.org) with questions!
