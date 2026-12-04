@@ -29,25 +29,19 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 | 14:30  | Kostas Leptokaropoulos  | [AI-Assisted Scientific Computing and App Development with MATLAB](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286168)  | MathWorks | 
 | 15:00  | Mike Mahoney | [A Whirlwind Tour of USGS' Water Data for the Nation]( https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286295)  | USGS | 
 | 15:30  | Sandeep Kumar Chittimalli  | [From Open Data to Open Decisions: Exposing Hidden Defaults and Methodological Assumptions in Agentic AI for Earth Observation — Case Studies with NASA PACE OCI and Copernicus Sentinel-3 OLCI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286423)  | SMDI & IEEE GRSS ENCS Chair | 
-| **Wed 17 Dec** |   |  |   | 
-| 10:00  | Natalie Raia  | Data Deep Dive: Physical Samples | University of Arizona | 
-| 10:30  | Alex Manda  | [Tour: Coastal Dynamics Sensing](https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277618)  | East Carolina University | 
-| 11:00  | Kostas Leptokaropoulos  | [Streamlining Open Data Workflows: Geospatial Access and Visualization in MATLAB](https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277625) | MathWorks | 
-| 11:30  | Karen Stocks | Looking for Ocean Data? Here are some resources | UC San Diego | 
-| 12:00  | Joseph Gum | A Look at Some Research Data Resiliency Efforts: Repository Crisis Scorecards and AGU Impactful Datasets | |
-| 12:30  | Alberto Accomazzi| The Science Explorer: Accelerating Discovery in the Earth and Space Sciences | Center for Astrophysics, Harvard & Smithsonian |
-| 13:30  | David Valentine | Exposing your datasets for discovery via Google Dataset Search | San Diego Supercomputer Center |
-| 14:00  | Kyra Selina Hagge | [Tour: Science for social and community change]( https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277622)  | East Carolina University | 
-| 14:30  | Kerstin Lehnert | Resilience of Data Infrastructure: Challenges and Opportunities in Time of Crisis | Lamont-Doherty Earth Observatory |
-| 15:00  | Rosemary Knight | Taking the Pulse of the Watershed | Stanford University |
-| 16:00  | Sarah Radel | [Tour: The Power of AI--Connecting Research, Data, and Discovery](https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277623)  | East Carolina University |
-| 16:30  | Shelley Stall  | Open Science How To: Code of Open Science Practice | AGU | 
-| 17:00  | Shelley Stall  | Open Science How To: Build Open Science Skills with your Team | AGU | 
+| **Wed 9 Dec** |   |  |   | 
+| 10:30  | Jonathan Gale  | [Making high-quality maps working with publicly accessible data]( https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286424) | MathWorks | 
+| 11:00  | Cian Dawson, Tour Leader  | [Tour: Drone-Mounted Sensors for Earth Science Studies](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286169)  | | 
+| 11:30  | Proma Sultana Borsha, Tour Leader  | [Tour: Wetland Ecohydrology and Monitoring](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286170) | | 
+| 12:00  | Shelley Stall | GeoFAIR - Hydrology  | AGU | 
+| 13:30  | Sophia Parafina | [Geophysics in the Cloud](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286290) | EarthScope |
+| 14:00  | Fatemeh Shirkhanloo | [Introduction to WRF-Hydro and the U.S. National Water Model: From Model Fundamentals to Practical Implementation](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286298) | Portland State University/NCAR/USGS |
+| 14:30  | Alberto Accomazzi | [One Search for Earth and Space Science: An Introduction to SciX](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286299) | NASA SciX; Center for Astrophysics | Harvard & Smithsonian |
+| 15:00  | Shelley Stall| GeoFAIR - Seismology | AGU | 
+| **Thurs 10 Dec** |   |  |   | 
+| 10:30  | Alberto Accomazzi  | [Tour: Open Science in the era of AI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286171) | SciX | 
 
-| **Thurs 18 Dec** |   |  |   | 
-| 11:00  | Ge (Jeff) Pu | [Tour: Distributed Hydrological Sensing - From Sensors to Data Sharing]( https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277625) | Large Lakes Observatory, University of Minnesota Duluth | 
-
-# Explore the Open Science Pavilion at AGU25!  
+# Explore the Open Science Hub @ AGU Central at AGU26!  
 
 The Open Science Pavilion at AGU25 is a bustling neighborhood of kiosks in the Exhibit Hall centered around the **[Open Science & Data Help Desk](https://www.esipfed.org/data-help-desk)**, which provides researchers with opportunities to engage with informatics experts in their domains. Through the Open Science & Data Help Desk, researchers can learn about skills and techniques that will help further their research and make their data and software more open and FAIR. Also in this space you will find the **[AGU Publications](https://www.agu.org/publish)** booth. Come talk to AGU staff to learn about AGU’s open science efforts, journals and books programs, and ESS Open Archive, AGU’s preprint server.  
  
