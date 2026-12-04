@@ -20,7 +20,7 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 | 14:30  | Stephen Moysey | [Hack the Earth: Build an Earth Science App at AGU!](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286280) | East Carolina University | 
 | 15:00  | Kyra Selina Hagge, Tour Leader | [Tour: Behind the Scenes - Scientific Publishing]( https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277573) | East Carolina University |  
 | **Tues 8 Dec** |   |  |   | 
-| 10:30  | Peter Marchetto, Tour Leader | [Tour: Environmental Sensing Systems](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286165) | FieldKit | | 11:00  | Stephen Moysey, Tour Leader  | [Tour: Creating Opportunities for Learners by Integrating Research, Education, Outreach, and Professional Development in a Science Career](https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277575) | East Carolina University | 
+| 10:30  | Peter Marchetto, Tour Leader | [Tour: Environmental Sensing Systems](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286165) | FieldKit | 
 | 11:00  | Lindsay Platt | [Stengthening Open Water Science Through Community, Tools, and Training at CUAHSI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286166) | CUAHSI | 
 | 11:30  | Mike Mahoney | [USGS Modernized Water Data APIs](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286282) | USGS | 
 | 12:00  | Jeloska Chavez-Paredez | [Open Air Data from 4,150 m: Community Low-Cost PM2.5 Monitoring in El Alto, Bolivia](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286422) | Center for Open Science | 
