@@ -29,7 +29,6 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 | 14:30  | Kostas Leptokaropoulos  | [AI-Assisted Scientific Computing and App Development with MATLAB](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286168)  | MathWorks | 
 | 15:00  | Mike Mahoney | [A Whirlwind Tour of USGS' Water Data for the Nation]( https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286295)  | USGS | 
 | 15:30  | Sandeep Kumar Chittimalli  | [From Open Data to Open Decisions: Exposing Hidden Defaults and Methodological Assumptions in Agentic AI for Earth Observation — Case Studies with NASA PACE OCI and Copernicus Sentinel-3 OLCI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286423)  | SMDI & IEEE GRSS ENCS Chair | 
-
 | **Wed 17 Dec** |   |  |   | 
 | 10:00  | Natalie Raia  | Data Deep Dive: Physical Samples | University of Arizona | 
 | 10:30  | Alex Manda  | [Tour: Coastal Dynamics Sensing](https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277618)  | East Carolina University | 
