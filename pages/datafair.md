@@ -47,35 +47,29 @@ The Open Science Pavilion at AGU25 is a bustling neighborhood of kiosks in the E
  
 ![image](/assets/img/pexels/DHD-AGU_800x184.png)
 
-## 2025 Pavilion Exhibitors ## 
-Explore how our exhibitors are driving innovation and making science more accessible, transparent, and inclusive. Discover the cutting-edge ways they are breaking down barriers and fostering collaboration, ensuring that knowledge and discoveries are open to all. 
- 
-
-  - **[MathWorks](https://www.mathworks.com/)**
-  
- - **[Center for Open Science](https://www.cos.io/)**
-
 
 # Full Session and Tour Descriptions 
-## Monday, 15 December
-**Date:** Monday, 15 December\
-**Time:** 15:00\
-**Title:** FAIR Open Science for AI in Geosciences\
-**Description:** AI and machine learning applications in geoscience relies on open data and open models. FAIR principles can help! This presentation will discuss how AI-ready data has empowered geoscience AI applications. Presenter: Douglas Rao, NC Institute for Climate Studies\
-**Presenter:** Douglas Rao, NC Institute for Climate Studies
-
-**Date:** Monday, 15 December\
-**Time:** 15:30\
-**Title:** Open Science Basics: Digital Presence\
-**Description:** Optimize your digital presence, increase discovery of your work to potential collaborators and partners, and receive credit when others use your work.\
+## Monday, 7 December
+**Date:** Monday, 7 December\
+**Time:** 14:00\
+**Title:** Global Data Resilience\
+**Description:** \
 **Presenter:** Shelley Stall, AGU
 
-**Date:** Monday, 15 December\
-**Time:** 16:00\
-**Title:** Tour: Smart Hydrology, Cloud-Connected Sensors & Data Platforms for Remote Water Monitoring\
-**Description:** This tour highlights new wireless and cloud-connected technologies for hydrology and water-quality monitoring. We will explore vendors offering low-power sensors, remote data platforms, and tools that reduce field labor while improving spatial and temporal coverage. 
-**[Sign up for this tour](https://gatherspot.org/)**\
-**Tour Leader:** Elnaz Pezeshki, East Carolina University
+**Date:** Monday, 7 December\
+**Time:** 14:30\
+**Title:** Hack the Earth: Build an Earth Science App at AGU\
+**Description:** Learn about this hackathon happening during AGU where your imagination is the only limit to how we collect, analyze, or share earth and space science data!  Contribute your app to the community repository to get feedback and participate in the competition.
+Learn how to participate in Hack the Earth at this talk or stop by the help desk to learn more about how you can contribute to the hackathon.  More information is available at: [https://hackagu26.lovable.app/](https://hackagu26.lovable.app/) 
+\
+**Presenter:** Stephen Moysey, East Carolina University
+
+**Date:** Monday, 7 December\
+**Time:** 15:00\
+**Title:** Tour: Behind the Scenes - Scientific Publishing\
+**Description:** Have you wondered what is behind a successful journal submission? Have you published, but not strategically? Would you benefit from knowing a few extra tips on how to get your research out into the world, straight from the publishers? Then this tour is for you! We will visit various journals' booths to ask in-depth questions around scientific publishing. Join us, all career levels are welcome and will leave with new information.
+**For the full schedule of exhibit hall tours or to sign up for one to help us plan, visit [https://tours.agustars.org/](https://tours.agustars.org/)**\
+**Tour Leader:** Kyra Selina Hagge, East Carolina University/University of North Carolina Wilmington
 
 ## Tuesday, 16 December
 **Date:** Tuesday, 16 December\
