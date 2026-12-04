@@ -17,7 +17,7 @@ Returning for AGU25: Sign up for expert-guided tours of the AGU25 Exhibit Hall.
 | ------------- | ------------- |------------- | ------------- | 
 |  **Mon 7 Dec**  |   |  |   | 
 | 14:00  | Shelley Stall | Global Data Resilience | AGU |  
-| 14:30  | Stephen Moysey | [Hack the Earth: Build an Earth Science App at AGU!](https://hackagu26.lovable.app/; https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286280) | East Carolina University | 
+| 14:30  | Stephen Moysey | [Hack the Earth: Build an Earth Science App at AGU!](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286280) | East Carolina University | 
 | 15:00  | Kyra Selina Hagge, Tour Leader | [Tour: Behind the Scenes - Scientific Publishing]( https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277573) | East Carolina University |  
 | **Tues 16 Dec** |   |  |   | 
 | 10:00  | Shelley Stall  | Open Science Basics: Datasets | AGU | 
