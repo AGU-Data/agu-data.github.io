@@ -10,7 +10,7 @@ tags: [Open Science Hub, AGU26]
 
 ## Schedule: Presentations and Exhibit Hall Tours at the Open Science Hub @ AGU Central ## 
 Catch short presentations followed by a chance to ask questions and engage with experts!
-Returning for AGU25: Sign up for expert-guided tours of the AGU25 Exhibit Hall. 
+Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall. 
 **Scroll down for full session details** 
 
 | Time     | Presenter         | Title | Organization |  
@@ -20,13 +20,16 @@ Returning for AGU25: Sign up for expert-guided tours of the AGU25 Exhibit Hall.
 | 14:30  | Stephen Moysey | [Hack the Earth: Build an Earth Science App at AGU!](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286280) | East Carolina University | 
 | 15:00  | Kyra Selina Hagge, Tour Leader | [Tour: Behind the Scenes - Scientific Publishing]( https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277573) | East Carolina University |  
 | **Tues 16 Dec** |   |  |   | 
-| 10:00  | Shelley Stall  | Open Science Basics: Datasets | AGU | 
-| 11:00  | Stephen Moysey, Tour Leader  | [Tour: Creating Opportunities for Learners by Integrating Research, Education, Outreach, and Professional Development in a Science Career](https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277575) | East Carolina University | 
-| 12:30  | Cian B. Dawson, Tour Leader | [Tour: Drone-Mounted Sensors for Geoscience Studies](https://agu.confex.com/agu/agu24/meetingapp.cgi/Session/244706)  | | 
-| 13:00  | Amanda Staller | [From Research Planning to Research Outputs: How OSF Connects Data Management Plans, Study Registrations, Projects, and Preprints]( https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277581) | Center for Open Science | 
-| 14:00  | Lisa Kempler | [Increasing Your Research and Teaching Impact with MATLAB: GenAI and Best Practices for Coding and Simulation](https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277766) | MathWorks | 
-| 15:00  | Sandeep Chittimalli | [A Free, Open-Access Tool for Remote Sensing Field Campaign Planning Using Satellite Overpass and Calibration Site](https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277762)  | Synectics for Management Decision Inc |
-| 16:00  | Chet Udell, Tour Leader | [Tour: Open Source Environmental Sensing](https://agu.confex.com/agu/agu24/meetingapp.cgi/Session/24416)  | Oregon State University | 
+| 10:30  | Peter Marchetto, Tour Leader | [Tour: Environmental Sensing Systems](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286165) | FieldKit | | 11:00  | Stephen Moysey, Tour Leader  | [Tour: Creating Opportunities for Learners by Integrating Research, Education, Outreach, and Professional Development in a Science Career](https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277575) | East Carolina University | 
+| 11:00  | Lindsay Platt | [Stengthening Open Water Science Through Community, Tools, and Training at CUAHSI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286166) | CUAHSI | 
+| 11:30  | Mike Mahoney | [USGS Modernized Water Data APIs](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286282) | USGS | 
+| 12:00  | Jeloska Chavez-Paredez | [Open Air Data from 4,150 m: Community Low-Cost PM2.5 Monitoring in El Alto, Bolivia](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286422) | Center for Open Science | 
+| 13:30  | Kate Wing | [Making data matter with data stewardship](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286445) | Intertidal Agency | 
+| 14:00  | Shelley Stall | GeoFAIR - Oceans  | AGU |
+| 14:30  | Kostas Leptokaropoulos  | [AI-Assisted Scientific Computing and App Development with MATLAB](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286168)  | MathWorks | 
+| 15:00  | Mike Mahoney | [A Whirlwind Tour of USGS' Water Data for the Nation]( https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286295)  | USGS | 
+| 15:30  | Sandeep Kumar Chittimalli  | [From Open Data to Open Decisions: Exposing Hidden Defaults and Methodological Assumptions in Agentic AI for Earth Observation — Case Studies with NASA PACE OCI and Copernicus Sentinel-3 OLCI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286423)  | SMDI & IEEE GRSS ENCS Chair | 
+
 | **Wed 17 Dec** |   |  |   | 
 | 10:00  | Natalie Raia  | Data Deep Dive: Physical Samples | University of Arizona | 
 | 10:30  | Alex Manda  | [Tour: Coastal Dynamics Sensing](https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277618)  | East Carolina University | 
