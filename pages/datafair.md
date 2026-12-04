@@ -3,22 +3,22 @@ layout: page
 title: Open Science Hub
 permalink: /OSDHD/
 feature-img: assets/img/pexels/OSDHD_3850x1138.jpg
-tags: [Open Science Pavilion, AGU25]
+tags: [Open Science Hub, AGU26]
 ---
 
-# Explore the Open Science Pavilion at AGU25!  
+# Explore the Open Science Hub @ AGU Central at AGU26!  
 
-## Schedule: Presentations and Exhibit Hall Tours at the Open Science Pavilion ## 
+## Schedule: Presentations and Exhibit Hall Tours at the Open Science Hub @ AGU Central ## 
 Catch short presentations followed by a chance to ask questions and engage with experts!
-New for AGU25: Sign up for expert-guided tours of the AGU25 Exhibit Hall. 
+Returning for AGU25: Sign up for expert-guided tours of the AGU25 Exhibit Hall. 
 **Scroll down for full session details** 
 
 | Time     | Presenter         | Title | Organization |  
 | ------------- | ------------- |------------- | ------------- | 
-|  **Mon 15 Dec**  |   |  |   | 
-| 15:00  | Douglas Rao | FAIR Open Science for AI in Geosciences | NC Institute for Climate Studies | 
-| 15:30  | Shelley Stall  | Open Science Basics: Digital Presence | AGU | 
-| 16:00  | Elnaz Pezeshki, Tour Leader | [Tour: Smart Hydrology, Cloud-Connected Sensors & Data Platforms for Remote Water Monitoring]( https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277573) | East Carolina University |  
+|  **Mon 7 Dec**  |   |  |   | 
+| 14:00  | Shelley Stall | Global Data Resilience | AGU |  
+| 14:30  | Stephen Moysey | [Hack the Earth: Build an Earth Science App at AGU!]( https://hackagu26.lovable.app/; https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286280) | East Carolina University | 
+| 15:00  | Kyra Selina Hagge, Tour Leader | [Tour: Behind the Scenes - Scientific Publishing]( https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277573) | East Carolina University |  
 | **Tues 16 Dec** |   |  |   | 
 | 10:00  | Shelley Stall  | Open Science Basics: Datasets | AGU | 
 | 11:00  | Stephen Moysey, Tour Leader  | [Tour: Creating Opportunities for Learners by Integrating Research, Education, Outreach, and Professional Development in a Science Career](https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277575) | East Carolina University | 
