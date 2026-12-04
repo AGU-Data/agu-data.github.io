@@ -127,101 +127,80 @@ Learn how to participate in Hack the Earth at this talk or stop by the help desk
 **Description:** The growing adoption of artificial intelligence (AI) agents in Earth observation introduces challenges in methodological transparency and computational reproducibility. Even when data and software are openly available, scientific outcomes may depend on undocumented methodological decisions made by AI agents or silently inherited from computational tool defaults. Using publicly available observations from NASA PACE OCI and Copernicus Sentinel-3 OLCI, this study examines methodological sensitivity in satellite-derived chlorophyll-a estimates in North Carolina's coastal waters between 2024 and 2026. A multiverse analysis evaluates methodological choices involving temporal compositing, statistical aggregation, seasonal sampling, and spatial processing. Through the Model Context Protocol (MCP), AI-assisted workflows are evaluated for assumption disclosure, methodological sensitivity, and computational reproducibility. A proposed Scientific Transparency Report documents methodological decisions, their origins, scientific consequences, and reproducibility status, extending open science beyond data and software accessibility toward transparent and accountable AI-assisted scientific decision-making.\
 **Presenter:** Sandeep Kumar Chittimalli, SMDI & IEEE GRSS ENCS Chair
 
-## Wednesday, 17 December
-**Date:** Wednesday, 17 December\
-**Time:** 10:00\
-**Title:** Data Deep Dive: Physical Samples\
-**Description:** Looking for information or resources on digital records for physical samples?  Join us for a community deep dive.\
-**Presenter:** Natalie Raia, University of Arizona
-
-**Date:** Wednesday, 17 December\
+## Wednesday, 9 December
+**Date:** Wednesday, 9 December\
 **Time:** 10:30\
-**Title:** Tour: Coastal Dynamics Sensing Solutions\
-**Description:** This tour explores emerging technologies that empower researchers to monitor water across the full hydrologic cycle - from precipitation and surface water flow to groundwater and estuarine systems. With a focus on saltwater intrusion and coastal dynamics, the tour will spotlight rugged, field-ready sensing solutions designed for long-term deployment in remote and variable environments.  **[Sign up for this tour](https://gatherspot.org/)**\
-**Tour Leader:** Alex Manda, East Carolina University
+**Title:** Making high-quality maps working with publicly accessible data\
+**Description:** Do you need to make reproducible and publication-ready maps?
 
-**Date:** Wednesday, 17 December\
+Jonathan will provide an overview of what’s new in mapping data import, analysis, and visualization with MATLAB, including some of the major new geospatial-related updates in the last few releases. 
+
+He'll show examples of map displays based on raster and vector data, including:
+•        sea ice via GRIB data from Copernicus
+•        landslide maps with PADUS data
+•        choropleth maps from FEMA data
+•        seismic waveforms with moment tensors from USGS
+•        land cover maps from the Multi-Resolution Land Characteristics (MRLC) Consortium
+•        satellite images from NASA, NEXRAD, Landsat, and others\
+**Presenter:** Jonathan Gale, MathWorks
+
+**Date:** Wednesday, 9 December\
 **Time:** 11:00\
-**Title:** Streamlining Open Data Workflows: Geospatial Access and Visualization in MATLAB\
-**Description:** Open Geoscience data is more accessible than ever, but working with it efficiently is often challenging and requires the right tools. In this session, we’ll explore how MATLAB can streamline access, preprocessing, filtering and visualization of geospatial datasets from widely used open resources. Through practical examples, participants will learn how to work with open datasets to create reproducible workflows. 
-Kostas Leptokaropoulos will demonstrate MATLAB workflows for
-•        Retrieving climate data via OPeNDAP
-•        Working with EuroSat satellite imagery 
-•        Accessing earthquake catalogs with the ISC Earthquake Toolbox and
-•        Analyzing/visualizing anthropogenic hazard data from EPOS.\
-**Presenter:** Kostas Leptokaropoulos, MathWorks
+**Title:** Tour: Drone-Mounted Sensors for Earth Science Studies\
+**Description:** Small drones (sUAS) are now used across the geoscience, from rivers to volcanoes to UXO surveys, and more! The variety of small, light-weight scientific sensors is rapidly expanding and evolving. Join us for a short expedition to the AGU26 Exhibit Hall to visit exhibitors who provide sensors that can be mounted on small drones for low-altitude airborne surveys. We’ll focus on sensors to study land surface, hydrology, and shallow subsurface. Come connect with colleagues and vendors!\
+**For the full schedule of exhibit hall tours or to sign up for one to help us plan, visit [https://tours.agustars.org/](https://tours.agustars.org/)**\
+**Tour Leader:** Cian Dawson
 
-**Date:** Wednesday, 17 December\
+**Date:** Wednesday, 9 December\
 **Time:** 11:30\
-**Title:** Looking for Ocean Data? Here are some resources\
-**Description:** This talk will introduce several ocean data repositories, including CCHDO and the Rolling Deck to Repository, provide links to additional ocean data sources, and describe current efforts related to cross-repository data search tools.\
-**Presenter:** Karen Stocks, Scripps Institution of Oceanography
+**Title:** Tour: Wetland Ecohydrology and Monitoring\
+**Description:** Wetlands play an important role in water storage, water quality, biodiversity, and flood reduction. This tour will explore technologies and resources used to monitor wetland hydrology, groundwater and surface water interactions, and water quality. Participants will learn how sensors, field monitoring tools, and geospatial technologies can help us understand wetland ecosystems and support restoration. This tour is for students, researchers, and anyone interested in wetlands and water resources.\
+**For the full schedule of exhibit hall tours or to sign up for one to help us plan, visit [https://tours.agustars.org/](https://tours.agustars.org/)**\
+**Tour Leader:** Proma Sultana Borsha 
 
-**Date:** Wednesday, 17 December\
+**Date:** Wednesday, 9 December\
 **Time:** 12:00\
-**Title:** A Look at Some Research Data Resiliency Efforts: Repository Crisis Scorecards and AGU Impactful Datasets\
-**Description:** A lot has been said about the stability of science today and the systems that support it. We'll discuss a couple of efforts started in 2025 to address research data resiliency, specifically the Repository Crisis Scorecards which is a tool to measure repository/archive organizational resiliency and AGU's Impactful Datasets, a democratic look at identifying important datasets in the Earth and Space Sciences.\
-**Presenter:** Joseph Gum
+**Title:** GeoFAIR - Hydrology \
+**Description:** \
+**Presenter:** Shelley Stall, AGU
 
-**Date:** Wednesday, 17 December\
-**Time:** 12:30\
-**Title:** The Science Explorer: Accelerating Discovery in the Earth and Space Sciences\
-**Description:** This presentation will provide an overview and demo of the Science Explorer, a NASA-funded digital library platform supporting open science efforts in the Earth and space research disciplines.\
-**Presenter:** Alberto Accomazzi, Center for Astrophysics | Harvard & Smithsonian
-
-**Date:** Wednesday, 17 December\
+**Date:** Wednesday, 9 December\
 **Time:** 13:30\
-**Title:** Exposing your datasets for discovery via Google Dataset Search\
-**Description:** Some Basics on Science on Schema.\
-**Presenter:** David Valentine, San Diego Supercomputer Center
+**Title:** Geophysics in the Cloud\
+**Description:** NSF National Geophysical Facility is expanding access to seismic and geodetic data by providing cloud-native data and cloud-based compute through GeoLab. This presentation introduces how to access cloud based data archives and demonstrates how they can be used in GeoLab applications.\
+**Presenter:** Sophia Parafina, EarthScope
 
-**Date:** Wednesday, 17 December\
+**Date:** Wednesday, 9 December\
 **Time:** 14:00\
-**Title:** Tour: Science for social and community change\
-**Description:** Do you ever wonder how your scientific training can lead to lasting societal change? Whether you are wondering how to turn your science into actionable policy, how to engage the next generation or simply want to find more ways to amplify what you care about - Join us on this tour where we explore pathways from and through science into politics, communities, and society. **[Sign up for this tour](https://gatherspot.org/)**\
-**Tour Leader:** Kyra Selina Hagge, East Carolina University
+**Title:** Introduction to WRF-Hydro and the U.S. National Water Model: From Model Fundamentals to Practical Implementation\
+**Description:** This presentation will provide an introduction to WRF-Hydro, the distributed hydrologic modeling framework underlying the U.S. National Water Model (NWM). It will cover the basic concepts of hydrologic modeling, key components of WRF-Hydro, and how the model simulates surface runoff, subsurface flow, and channel routing. The session will also introduce the practical workflow, including model installation and setup, Linux and HPC environments, domain development, and meteorological forcing datasets such as NLDAS-2 and CONUS404. Finally, it will highlight WRF-Hydro's role in the NWM and its applications in hydrologic research, providing participants with a basic understanding of how to get started with the model.\
+**Presenter:** Fatemeh Shirkhanloo, Portland State University
 
-**Date:** Wednesday, 17 December\
+**Date:** Wednesday, 9 December\
 **Time:** 14:30\
-**Title:** Resilience of Data Infrastructure: Challenges and Opportunities in Time of Crisis\
-**Description:** This presentation will report on activities at the IEDA2 data facility to increase resilience of EarthChem and SESAR as two data systems that the community relies on for sharing data and sample metadata.\
-**Presenter:** Kerstin Lehnert, Lamont-Doherty Earth Observatory
+**Title:** One Search for Earth and Space Science: An Introduction to SciX\
+**Description:** The Science Explorer (SciX) is NASA’s open platform for discovering Earth science, planetary science, heliophysics, astrophysics, and biological and physical sciences research. Built on more than 30 years of operating the NASA Astrophysics Data System (ADS), SciX indexes the literature together with the datasets, software, and other research products it cites, and links them to each other. This talk shows how researchers can use SciX to search across disciplines, track citations to their papers and datasets, and set up notifications for new work in their field.\
+**Presenter:** Alberto Accomazzi, SciX
 
-**Date:** Wednesday, 17 December\
+**Date:** Wednesday, 9 December\
 **Time:** 15:00\
-**Title:** Taking the Pulse of the Watershed\
-**Description:** Through a recently launched Open Science project, Taking the Pulse of the Watershed, with a field area in California’s Central Valley, we are developing a sensor-informed framework to advance groundwater science and management. With a commitment to effective communication within the scientific community, with those in local and state agencies, and with the farming community and other stakeholders, we are exploring new platforms for collaboration and publication that enhance impact on both science and society.\
-**Presenter:** Rosemary Knight, Stanford University
+**Title:** GeoFAIR - Seismology\
+**Description:** \
+**Tour Leader:** Shelley Stall, AGU
 
-**Date:** Wednesday, 17 December\
-**Time:** 16:00\
-**Title:** Tour: The Power of AI--Connecting Research, Data, and Discovery\
-**Description:** This tour explores how artificial intelligence is transforming the entire scientific workflow, from open research to real-world applications. Participants will visit arXiv, CoCalc, Mathworks, and Esri to see how AI supports collaboration, modeling analytics, and geospatial intelligence. Together, these vendors demonstrate how AI tools are advancing data-driven discovery, environmental insights, and applied solutions to connect research innovation with societal impact. **[Sign up for this tour](https://gatherspot.org/)**\
-**Tour Leader:** Sarah Radel, East Carolina University
-
-**Date:** Wednesday, 17 December\
-**Time:** 16:30\
-**Title:** Open Science How To: Code of Open Science Practice\
-**Description:** Improve your team’s open practices. Codify these practices in your team’s Code of Open Science Practice.\
-**Presenter:** Shelley Stall, AGU
-
-**Date:** Wednesday, 17 December\
-**Time:** 17:00\
-**Title:** Open Science How To: Build Open Science Skills with your Team\
-**Description:** Streamline your team’s research needs with resources that ensure they are as efficient, collaborative and open as possible.\
-**Presenter:** Shelley Stall, AGU
-
-## Thursday, 18 December
-**Date:** Thursday, 18 December\
+## Thursday, 10 December
+**Date:** Thursday, 10 December\
 **Time:** 11:00\
-**Title:** Tour: Distributed Hydrological Sensing - From Sensors to Data Sharing\
-**Description:** This tour will visit five vendors in the exhibitor's hall related to distributed hydrologic sensing subtopics, covering the entire process from sensor selection to data sharing. Subtopics will include sensor network building, data management, and data sharing/publication. Visiting booth will include Campbell Scientific, In-Situ, Xylem, Esri, and CUASHI. The main goal of this tour is to explore options for various components for building distributed hydrologic sensing networks from scratch. Exploration will be conducted by visiting industry leaders in hydrologic sensor development, data management, and data publication. **[Sign up for this tour](https://gatherspot.org/)**\
-**Tour Leader:** Ge (Jeff) Pu, Large Lakes Observatory, University of Minnesota Duluth
+**Title:** Tour: Open Science in the era of AI\
+**Description:** AI tools now search, summarize, and increasingly help write the research literature. What does that mean for open science? This tour visits the people building open infrastructure for Earth and space science (SciX, arXiv, NASA Open Science, AGU’s ESS Open Archive, and ESIP) to talk about AI-assisted discovery, preprints and open access, and data that both people and machines can use. This tour is for anyone who publishes, searches the literature, or shares data, from students to data managers.\
+**For the full schedule of exhibit hall tours or to sign up for one to help us plan, visit [https://tours.agustars.org/](https://tours.agustars.org/)**\
+**Tour Leader:** Alberto Accomazzi, SciX
 
-**Open Science Pavilion Hours**<br>
-Monday, 15 December, 3-6pm<br>
-Tuesday, 16 December, 10am-6pm<br>
-Wednesday, 17 December, 10am-6pm<br>
+
+**Open Science Hub Hours**<br>
+Monday, 15 December, 1:30-4:30pm<br>
+Tuesday, 16 December, 10am-4:30pm<br>
+Wednesday, 17 December, 10am-4:30pm<br>
 Thursday, 18 December, 10am-1pm
 
 Contact [Brian Sedora](mailto:bsedora@agu.org) with questions!
