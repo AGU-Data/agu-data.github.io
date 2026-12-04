@@ -45,7 +45,6 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 
 The Open Science Pavilion at AGU25 is a bustling neighborhood of kiosks in the Exhibit Hall centered around the **[Open Science & Data Help Desk](https://www.esipfed.org/data-help-desk)**, which provides researchers with opportunities to engage with informatics experts in their domains. Through the Open Science & Data Help Desk, researchers can learn about skills and techniques that will help further their research and make their data and software more open and FAIR. Also in this space you will find the **[AGU Publications](https://www.agu.org/publish)** booth. Come talk to AGU staff to learn about AGU’s open science efforts, journals and books programs, and ESS Open Archive, AGU’s preprint server.  
  
-![image](/assets/img/pexels/DHD-AGU_800x184.png)
 
 
 # Full Session and Tour Descriptions 
@@ -71,60 +70,62 @@ Learn how to participate in Hack the Earth at this talk or stop by the help desk
 **For the full schedule of exhibit hall tours or to sign up for one to help us plan, visit [https://tours.agustars.org/](https://tours.agustars.org/)**\
 **Tour Leader:** Kyra Selina Hagge, East Carolina University/University of North Carolina Wilmington
 
-## Tuesday, 16 December
-**Date:** Tuesday, 16 December\
-**Time:** 10:00\
-**Title:** Open Science Basics: Datasets\
-**Description:** Plan, manage and share your data.\
-**Presenter:** Shelley Stall, AGU
+## Tuesday, 8 December
+**Date:** Tuesday, 8 December\
+**Time:** 10:30\
+**Title:** Tour: Environmental Sensing Systems\
+**Description:** We'll be looking at the current landscape of environmental sensing systems, the dataloggers that comprise them, and how to select ones for your particular application. The tour will stop by booths of both datalogger and sensor providers and explore capabilities of these system components.\
+**For the full schedule of exhibit hall tours or to sign up for one to help us plan, visit [https://tours.agustars.org/](https://tours.agustars.org/)**\
+**Tour Leader:** Peter Marchetto, FieldKit
 
-**Date:** Tuesday, 16 December\
+**Date:** Tuesday, 8 December\
 **Time:** 11:00\
-**Title:** Tour: Creating Opportunities for Learners by Integrating Research, Education, Outreach, and Professional Development in a Science Career\
-**Description:** What novel approaches are people using to engage learners in new ways? From field work abroad to virtual research experiences - we will explore how innovative programming, technology, and public engagement can transform your career. We welcome all those interested in learning more about how science education, communication, and public outreach can transform your career regardless of experience level. **[Sign up for this tour](https://gatherspot.org/)**\
-**Tour Leader:** Stephen Moysey, East Carolina University
+**Title:** Stengthening Open Water Science Through Community, Tools, and Training at CUAHSI\
+**Description:** Open and reproducible practices are now an expected part of water research, from funder and journal requirements to how we build on one another's work. Yet the skills, time, and resources needed to meet those expectations are still unevenly distributed across our community. In this session, we will highlight how CUAHSI supports water researchers through tools, training, and opportunities to connect with one another throughout the research lifecycle. Our goal is to help researchers connect with the resources and people that enable robust, trustworthy, and novel scientific findings. While water scientists may be our home crowd, all disciplines are welcome since these challenges and solutions often extend beyond water.\
+**Presenter:** Lindsay Platt, CUAHSI
 
-**Date:** Tuesday, 16 December\
-**Time:** 12:30\
-**Title:** Tour: Drone-Mounted Sensors for Geoscience Studies\
-**Description:** In the last decade, the use of drone-mounted sensors has become an integral part of the geoscience research toolbox. Small uncrewed aircraft systems (sUAS, or drones) are now used in almost all geoscience fields, from volcanoes to hydrology to natural hazards, and more! Just as drone platform capabilities and availability have increased, the variety of small, light-weight scientific sensors is also rapidly expanding and evolving. Join us for a short expedition to the AGU25 Exhibit Hall to visit exhibitors who provide sensors that can be mounted on small drones for low-altitude airborne surveys. We'll discuss examples of the types of sensors available, and considerations for sensor selection and drone-survey planning. Whether you are just exploring the potential application of these emerging tools to your science, or they are the backbone of your work, please join us to share knowledge and connect with other interested community members. **[Sign up for this tour](https://gatherspot.org/)**\
-**Tour Leader:** Cian Dawson
+**Date:** Tuesday, 8 December\
+**Time:** 11:30\
+**Title:** USGS Modernized Water Data APIs\
+**Description:** Come learn about the U.S. Geological Survey (USGS) Water Services APIs! In 2025 USGS modernized the API endpoints, providing the same data that you’re used to but with a new API interface and response format. The updated APIs follow the OGC API – Features spec, making them more interoperable, script-friendly, and GIS-ready.\ 
+​Mike Mahoney is the USGS Product Owner for the water data APIs, focusing on the development of data delivery systems to enhance the National Water Information System (NWIS).\
+**Presenter:** Mike Mahoney, USGS
 
-**Date:** Tuesday, 16 December\
-**Time:** 13:00\
-**Title:** From Research Planning to Research Outputs: How OSF Connects Data Management Plans, Study Registrations, Projects, and Preprints\
-**Description:** This talk will walk through the narrative of beginning with a data or study management plan using OSF Registrations, and show how all resulting outputs—projects, datasets, documentation, and preprints—can be integrated and linked to create a transparent, end-to-end research story.\
-**Presenters:** Daniel Steger, Technical Community Manager, Center for Open Science (COS), Blaine Butler, Product Manager, Center for Open Science (COS)
+**Date:** Tuesday, 8 December\
+**Time:** 12:00\
+**Title:** Open Air Data from 4,150 m: Community Low-Cost PM2.5 Monitoring in El Alto, Bolivia\
+**Description:** As far as I can tell, El Alto, Bolivia (about 4,150 m above sea level) has no open, individually queryable PM2.5 data. This talk presents a community-hosted campaign that used two low-cost sensors, an AirGradient O-1PST and an Atmotube PRO 2, at traffic, commercial and residential sites. I'll explain how we corrected the readings for altitude, why a cross-sensor correction trained at one site did not transfer to the others, and how local hosts kept the campaign going after institutional partners withdrew. I'll close with what this means for building open air quality data in a city with no public PM2.5 record, and how it connects to OpenAQ.\
+**Presenter:** Jeloska Chavez-Paredez, OpenAQ
 
-**Date:** Tuesday, 16 December\
+**Date:** Tuesday, 8 December\
+**Time:** 13:30\
+**Title:** Making data matter with data stewardship\
+**Description:** Everyone from managers to field researchers has a role to play in delivering trusted, reliable earth science information. Data stewardship connects practice to purpose, beyond any one tool or project, helping teams stay aligned and maximize their data's impact. Intertidal Agency's free and open ocean data stewardship training materials draw on five years of working with researchers, businesses, governments, and nonprofit organizations. We'll walk through the core elements and exercises and then ask you what's missing and what we should build next.\
+**Presenter:** Kate Wing, Intertidal Agency
+
+**Date:** Tuesday, 8 December\
 **Time:** 14:00\
-**Title:** Increasing Your Research and Teaching Impact with MATLAB: GenAI and Best Practices for Coding and Simulation\
-**Description:** AI, GenAI, Mapping, Image Processing, Radar . . . so much to learn!
-Learn how to ramp up on new technology areas while getting your project work done faster.
-This talk will cover the components required to conduct effective open research (and teaching), including sensor use, automated coding, true-to-life simulation, and sharing and reuse.
-During the talk, Lisa Kempler will demonstrate new ways to speed up coding and simulation, including through the use of MATLAB Copilot and MATLAB GPT (aka “GenAI”) and how you can apply the same tools to your work.\
-**Presenter:** Lisa Kempler, MathWorks
-
-**Date:** Tuesday, 16 December\
-**Time:** 15:00\
-**Title:** A Free, Open-Access Tool for Remote Sensing Field Campaign Planning Using Satellite Overpass and Calibration Site Data\
-**Description:** FieldAssist-Cal is an open-source, web-based application designed to support the remote sensing community in planning field campaigns for vicarious calibration, cross-calibrations, ground sampling, and environmental monitoring. The tool provides an integrated environment that combines multi-sensor satellite overpass predictions, local weather forecasts, and site-specific metadata to help researchers align field activities with optimal observational conditions.
-Users can select a Region of Interest (ROI) or specify a location, then explore upcoming pass times, solar geometry, sensor viewing angles, and associated weather parameters to optimize field readiness. For calibration-focused workflows, FieldAssist-Cal enables users to generate Top-of-Atmosphere (TOA) reflectance from Google Earth Engine for Landsat and Sentinel missions. Researchers can select date-specific windows and produce time-series plots, supporting temporal analysis and pre-campaign evaluation.
-Planned future enhancements will allow users to store generated time-series plots and associated datasets within the platform, enabling quick retrieval during ongoing research rather than regenerating results. This capability is designed to save significant time for researchers, scientists, and students working across Earth observation disciplines.
-As a community-driven, open-access tool, FieldAssist-Cal promotes time savings, effective planning, reproducibility, transparency, and overall efficiency in field campaign preparation and calibration support.\
-**Presenter:** Sandeep Chittimalli, Synectics for Management Decision Inc.
-
-**Date:** Tuesday, 16 December\
-**Time:** 16:00\
-**Title:** Tour: Open Source Environmental Sensing\
-**Description:** Embark on a sensors safari where we roam the AGU Exhibit Hall in search of organizations that work with scientists to produce open source environmental sensor systems. The tour will be lead by Director of the Openly Published Environmental Sensing Lab from Oregon State University. Sign up for this tour  Tour Leader: Chat Udell, Oregon State University. **[Sign up for this tour](https://gatherspot.org/)**\
-**Tour Leader:** Chet Udell, Oregon State University
-
-**Date:** Tuesday, 16 December\
-**Time:** 17:00\
-**Title:** Open Science Basics: Software\
-**Description:** Plan, manage and share your software.\
+**Title:** GeoFAIR - Oceans\
+**Description:**\
 **Presenter:** Shelley Stall, AGU
+
+**Date:** Tuesday, 8 December\
+**Time:** 14:30\
+**Title:** AI-Assisted Scientific Computing and App Development with MATLAB\
+**Description:** Explore how MATLAB can support modern scientific workflows through AI-assisted coding, automation, and integration with external tools. Through practical examples, we'll look at how agentic AI and the MATLAB MCP Server can help researchers leverage existing computational capabilities, develop new workflows, and build scientific applications.\
+**Presenter:** Kostas Leptokaropoulos, MathWorks
+
+**Date:** Tuesday, 8 December\
+**Time:** 15:00\
+**Title:** A Whirlwind Tour of USGS' Water Data for the Nation\
+**Description:** USGS has been working to modernize its water data infrastructure since 2018, replacing the legacy NWISWeb system with the modernized Water Data for the Nation (WDFN). WDFN provides the same data as NWISWeb with a focus on accessibility and ease-of-use, ensuring USGS water data will remain available for years to come. This talk provides a whirlwind tour through WDFN, highlighting where to find key data and exciting new functionality as part of the modernized system.\
+**Presenter:** Mike Mahoney, USGS
+
+**Date:** Tuesday, 8 December\
+**Time:** 15:30\
+**Title:** From Open Data to Open Decisions: Exposing Hidden Defaults and Methodological Assumptions in Agentic AI for Earth Observation — Case Studies with NASA PACE OCI and Copernicus Sentinel-3 OLCI\
+**Description:** The growing adoption of artificial intelligence (AI) agents in Earth observation introduces challenges in methodological transparency and computational reproducibility. Even when data and software are openly available, scientific outcomes may depend on undocumented methodological decisions made by AI agents or silently inherited from computational tool defaults. Using publicly available observations from NASA PACE OCI and Copernicus Sentinel-3 OLCI, this study examines methodological sensitivity in satellite-derived chlorophyll-a estimates in North Carolina's coastal waters between 2024 and 2026. A multiverse analysis evaluates methodological choices involving temporal compositing, statistical aggregation, seasonal sampling, and spatial processing. Through the Model Context Protocol (MCP), AI-assisted workflows are evaluated for assumption disclosure, methodological sensitivity, and computational reproducibility. A proposed Scientific Transparency Report documents methodological decisions, their origins, scientific consequences, and reproducibility status, extending open science beyond data and software accessibility toward transparent and accountable AI-assisted scientific decision-making.\
+**Presenter:** Sandeep Kumar Chittimalli, SMDI & IEEE GRSS ENCS Chair
 
 ## Wednesday, 17 December
 **Date:** Wednesday, 17 December\
