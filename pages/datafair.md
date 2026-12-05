@@ -25,7 +25,7 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 | 11:30  | Mike Mahoney | [USGS Modernized Water Data APIs](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286282) | USGS | 
 | 12:00  | Jeloska Chavez-Paredez | [Open Air Data from 4,150 m: Community Low-Cost PM2.5 Monitoring in El Alto, Bolivia](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286422) | Center for Open Science | 
 | 13:30  | Kate Wing | [Making data matter with data stewardship](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286445) | Intertidal Agency | 
-| 14:00  | Shelley Stall | GeoFAIR - Oceans  | AGU |
+| 14:00  | Shelley Stall | [GeoFAIR and Oceans](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286498) | AGU |
 | 14:30  | Kostas Leptokaropoulos  | [AI-Assisted Scientific Computing and App Development with MATLAB](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286168)  | MathWorks | 
 | 15:00  | Mike Mahoney | [A Whirlwind Tour of USGS' Water Data for the Nation]( https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286295)  | USGS | 
 | 15:30  | Sandeep Kumar Chittimalli  | [From Open Data to Open Decisions: Exposing Hidden Defaults and Methodological Assumptions in Agentic AI for Earth Observation — Case Studies with NASA PACE OCI and Copernicus Sentinel-3 OLCI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286423)  | SMDI & IEEE GRSS ENCS Chair | 
@@ -33,11 +33,11 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 | 10:30  | Jonathan Gale  | [Making high-quality maps working with publicly accessible data]( https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286424) | MathWorks | 
 | 11:00  | Cian Dawson, Tour Leader  | [Tour: Drone-Mounted Sensors for Earth Science Studies](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286169)  | | 
 | 11:30  | Proma Sultana Borsha, Tour Leader  | [Tour: Wetland Ecohydrology and Monitoring](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286170) | | 
-| 12:00  | Shelley Stall | GeoFAIR - Hydrology  | AGU | 
+| 12:00  | Shelley Stall | [GeoFAIR and Hydrology](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286497)  | AGU | 
 | 13:30  | Sophia Parafina | [Geophysics in the Cloud](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286290) | EarthScope |
 | 14:00  | Fatemeh Shirkhanloo | [Introduction to WRF-Hydro and the U.S. National Water Model: From Model Fundamentals to Practical Implementation](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286298) | Portland State University/NCAR/USGS |
 | 14:30  | Anna Kelbert | [One Search for Earth and Space Science: An Introduction to SciX](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286299) | Science Explorer (SciX), Center for Astrophysics - Harvard & Smithsonian.| 
-| 15:00  | Shelley Stall| GeoFAIR - Seismology | AGU | 
+| 15:00  | Shelley Stall| [GeoFAIR and Seismology](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286496) | AGU | 
 | **Thurs 10 Dec** |   |  |   | 
 | 10:30  | Suze Kundu | [Tour: Open Science in the era of AI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286171) | SciX | 
 
@@ -123,8 +123,8 @@ Learn how to participate in Hack the Earth at this talk or stop by the help desk
 
 **Date:** Tuesday, 8 December\
 **Time:** 14:00\
-**Title:** GeoFAIR - Oceans\
-**Description:**\
+**Title:** [GeoFAIR and Oceans](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286498)\
+**Description:** Learn how the GeoFAIR project is supporting AGU Section leadership to bring data and software resources and support to their membership. The Ocean data community is enthusiastic and coordinating across the efforts of the Ocean Decade, EGU, JpGU, TOS, and ASLO.\
 **Presenter:** Shelley Stall, AGU
 
 **Date:** Tuesday, 8 December\
@@ -178,8 +178,8 @@ He'll show examples of map displays based on raster and vector data, including:
 
 **Date:** Wednesday, 9 December\
 **Time:** 12:00\
-**Title:** GeoFAIR - Hydrology \
-**Description:** \
+**Title:** [GeoFAIR and Hydrology](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286497) \
+**Description:** Learn how the GeoFAIR project is supporting AGU Section leadership to bring data and software resources and support to their membership. The Hydrology data community is enthusiastic and coordinating across the efforts of the Internet of Water, CUAHSI, EGU, and JpGU. \
 **Presenter:** Shelley Stall, AGU
 
 **Date:** Wednesday, 9 December\
@@ -202,8 +202,8 @@ He'll show examples of map displays based on raster and vector data, including:
 
 **Date:** Wednesday, 9 December\
 **Time:** 15:00\
-**Title:** GeoFAIR - Seismology\
-**Description:** \
+**Title:** [GeoFAIR and Seismology](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286496)\
+**Description:** Learn how the GeoFAIR project is supporting AGU Section leadership to improve data citation and attribution. The Seismology data community is enthusiastic and coordinating across the efforts of EarthScope, AuScope, EPOS, Earth Science New Zealand, EGU, and JpGU.\
 **Tour Leader:** Shelley Stall, AGU
 
 ## Thursday, 10 December
