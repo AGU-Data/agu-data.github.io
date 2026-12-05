@@ -41,12 +41,35 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 | **Thurs 10 Dec** |   |  |   | 
 | 10:30  | Alberto Accomazzi  | [Tour: Open Science in the era of AI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286171) | SciX | 
 
+## Schedule: Office hour at the Open Science & Data help Desk ## 
+**Tuesday, 8 December, 14:00-16:00 - [Ocean Data Office Hours](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286502)**
+**Wednesday, 9 December, 11:00-13:00 - [Water/Hydrologic Data Office Hours](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286503)**
+**Wednesday, 9 December, 14:00-16:00 - [Seismologic Data Office Hours](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286504)**
+
+# Office Hours 
+**Date:** Tuesday, 8 December\
+**Time:** 14:00-16:00\
+**Title:** [Ocean Data Office Hours](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286502)\
+**Description:** Have a question about Ocean Data? Join us at the Data Help Desk for Ocean Data Office Hours!  Supported by the data team at BCO-DMO!\
+**Location:** Open Science & Data Help Desk
+
+**Date:** Wednesday, 9 December\
+**Time:** 11:00-13:00\
+**Title:** [Water/Hydrologic Data Office Hours](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286503)\
+**Description:** Have a question about Water/Hydrologic Data? Join us at the Data Help Desk for Water/Hydrologic Data Office Hours! Supported by the data team at CUAHSI!\
+**Location:** Open Science & Data Help Desk
+
+**Date:** Wednesday, 9 December\
+**Time:** 14:00-16:00\
+**Title:** [Seismologic Data Office Hours](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286504)\
+**Description:** Have a question about Ocean Data? Join us at the Data Help Desk for Ocean Data Office Hours!  Supported by the data team at BCO-DMO!\
+**Location:** Open Science & Data Help Desk
+
+
 # Explore the Open Science Hub @ AGU Central at AGU26!  
 
-The Open Science Pavilion at AGU25 is a bustling neighborhood of kiosks in the Exhibit Hall centered around the **[Open Science & Data Help Desk](https://www.esipfed.org/data-help-desk)**, which provides researchers with opportunities to engage with informatics experts in their domains. Through the Open Science & Data Help Desk, researchers can learn about skills and techniques that will help further their research and make their data and software more open and FAIR. Also in this space you will find the **[AGU Publications](https://www.agu.org/publish)** booth. Come talk to AGU staff to learn about AGU’s open science efforts, journals and books programs, and ESS Open Archive, AGU’s preprint server.  
+The Open Science Pavilion at AGU26 is centered around the **[Open Science & Data Help Desk](https://www.esipfed.org/data-help-desk)**, which provides researchers with opportunities to engage with informatics experts in their domains.  In this space you can engage with community leaders from a range of expertise to learn about available data and software resources you can use in your own work, including tools you might build into the science app you create during the Hack the Earth event running throughout AGU! Come to the Hub to explore problems, ideas, and opportunities for how you can keep your work FAIR and Open!    
  
-
-
 # Full Session and Tour Descriptions 
 ## Monday, 7 December
 **Date:** Monday, 7 December\
