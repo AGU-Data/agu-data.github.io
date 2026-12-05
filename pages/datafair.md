@@ -39,7 +39,7 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 | 14:30  | Anna Kelbert | [One Search for Earth and Space Science: An Introduction to SciX](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286299) | Science Explorer (SciX), Center for Astrophysics - Harvard & Smithsonian.| 
 | 15:00  | Shelley Stall| GeoFAIR - Seismology | AGU | 
 | **Thurs 10 Dec** |   |  |   | 
-| 10:30  | Alberto Accomazzi  | [Tour: Open Science in the era of AI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286171) | SciX | 
+| 10:30  | Suze Kundu | [Tour: Open Science in the era of AI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286171) | SciX | 
 
 # Office Hours 
 **Date:** Tuesday, 8 December\
