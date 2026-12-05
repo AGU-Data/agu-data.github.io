@@ -36,7 +36,7 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 | 12:00  | Shelley Stall | GeoFAIR - Hydrology  | AGU | 
 | 13:30  | Sophia Parafina | [Geophysics in the Cloud](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286290) | EarthScope |
 | 14:00  | Fatemeh Shirkhanloo | [Introduction to WRF-Hydro and the U.S. National Water Model: From Model Fundamentals to Practical Implementation](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286298) | Portland State University/NCAR/USGS |
-| 14:30  | Alberto Accomazzi | [One Search for Earth and Space Science: An Introduction to SciX](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286299) | NASA SciX; Center for Astrophysics | 
+| 14:30  | Anna Kelbert | [One Search for Earth and Space Science: An Introduction to SciX](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286299) | Science Explorer (SciX), Center for Astrophysics - Harvard & Smithsonian.| 
 | 15:00  | Shelley Stall| GeoFAIR - Seismology | AGU | 
 | **Thurs 10 Dec** |   |  |   | 
 | 10:30  | Alberto Accomazzi  | [Tour: Open Science in the era of AI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286171) | SciX | 
