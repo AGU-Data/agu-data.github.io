@@ -63,7 +63,7 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 
 # Explore the Open Science Hub @ AGU Central at AGU26!  
 
-The Open Science Pavilion at AGU26 is centered around the **[Open Science & Data Help Desk](https://www.esipfed.org/data-help-desk)**, which provides researchers with opportunities to engage with informatics experts in their domains.  In this space you can engage with community leaders from a range of expertise to learn about available data and software resources you can use in your own work, including tools you might build into the science app you create during the Hack the Earth event running throughout AGU! Come to the Hub to explore problems, ideas, and opportunities for how you can keep your work FAIR and Open!    
+The Open Science Pavilion at AGU26 is centered around the **[Open Science & Data Help Desk](https://www.esipfed.org/data-help-desk){:target="_blank"}**, which provides researchers with opportunities to engage with informatics experts in their domains.  In this space you can engage with community leaders from a range of expertise to learn about available data and software resources you can use in your own work, including tools you might build into the science app you create during the Hack the Earth event running throughout AGU! Come to the Hub to explore problems, ideas, and opportunities for how you can keep your work FAIR and Open!    
  
 # Full Session and Tour Descriptions 
 ## Monday, 7 December
