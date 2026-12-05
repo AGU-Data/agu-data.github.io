@@ -41,11 +41,6 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 | **Thurs 10 Dec** |   |  |   | 
 | 10:30  | Alberto Accomazzi  | [Tour: Open Science in the era of AI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286171) | SciX | 
 
-## Schedule: Office hour at the Open Science & Data help Desk ## 
-**Tuesday, 8 December, 14:00-16:00 - [Ocean Data Office Hours](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286502)**
-**Wednesday, 9 December, 11:00-13:00 - [Water/Hydrologic Data Office Hours](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286503)**
-**Wednesday, 9 December, 14:00-16:00 - [Seismologic Data Office Hours](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286504)**
-
 # Office Hours 
 **Date:** Tuesday, 8 December\
 **Time:** 14:00-16:00\
