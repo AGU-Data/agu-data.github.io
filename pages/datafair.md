@@ -198,7 +198,7 @@ He'll show examples of map displays based on raster and vector data, including:
 **Time:** 14:30\
 **Title:** One Search for Earth and Space Science: An Introduction to SciX\
 **Description:** The Science Explorer (SciX) is NASA’s open platform for discovering Earth science, planetary science, heliophysics, astrophysics, and biological and physical sciences research. Built on more than 30 years of operating the NASA Astrophysics Data System (ADS), SciX indexes the literature together with the datasets, software, and other research products it cites, and links them to each other. This talk shows how researchers can use SciX to search across disciplines, track citations to their papers and datasets, and set up notifications for new work in their field.\
-**Presenter:** Alberto Accomazzi, SciX
+**Presenter:** Anna Kelbert, Science Explorer (SciX), Center for Astrophysics | Harvard & Smithsonian
 
 **Date:** Wednesday, 9 December\
 **Time:** 15:00\
@@ -212,7 +212,7 @@ He'll show examples of map displays based on raster and vector data, including:
 **Title:** Tour: Open Science in the era of AI\
 **Description:** AI tools now search, summarize, and increasingly help write the research literature. What does that mean for open science? This tour visits the people building open infrastructure for Earth and space science (SciX, arXiv, NASA Open Science, AGU’s ESS Open Archive, and ESIP) to talk about AI-assisted discovery, preprints and open access, and data that both people and machines can use. This tour is for anyone who publishes, searches the literature, or shares data, from students to data managers.\
 **For the full schedule of exhibit hall tours or to sign up for one to help us plan, visit [https://tours.agustars.org/](https://tours.agustars.org/)**\
-**Tour Leader:** Alberto Accomazzi, SciX
+**Tour Leader:** Suze Kundu, SciX
 
 
 **Open Science Hub Hours**<br>
