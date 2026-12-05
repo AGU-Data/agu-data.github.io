@@ -44,7 +44,7 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 # Office Hours 
 **Date:** Tuesday, 8 December\
 **Time:** 14:00-16:00\
-**Title:** [Ocean Data Office Hours](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286502){:target="_blank"}
+**Title:** [Ocean Data Office Hours](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286502){:target="_blank"}\
 **Description:** Have a question about Ocean Data? Join us at the Open Science & Data Help Desk for Ocean Data Office Hours!  Supported by the data team at BCO-DMO!\
 **Location:** Open Science & Data Help Desk
 
