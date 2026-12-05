@@ -45,19 +45,19 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 **Date:** Tuesday, 8 December\
 **Time:** 14:00-16:00\
 **Title:** [Ocean Data Office Hours](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286502)\
-**Description:** Have a question about Ocean Data? Join us at the Data Help Desk for Ocean Data Office Hours!  Supported by the data team at BCO-DMO!\
+**Description:** Have a question about Ocean Data? Join us at the Open Science & Data Help Desk for Ocean Data Office Hours!  Supported by the data team at BCO-DMO!\
 **Location:** Open Science & Data Help Desk
 
 **Date:** Wednesday, 9 December\
 **Time:** 11:00-13:00\
 **Title:** [Water/Hydrologic Data Office Hours](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286503)\
-**Description:** Have a question about Water/Hydrologic Data? Join us at the Data Help Desk for Water/Hydrologic Data Office Hours! Supported by the data team at CUAHSI!\
+**Description:** Have a question about Water/Hydrologic Data? Join us at the Open Science & Data Help Desk for Water/Hydrologic Data Office Hours! Supported by the data team at CUAHSI!\
 **Location:** Open Science & Data Help Desk
 
 **Date:** Wednesday, 9 December\
 **Time:** 14:00-16:00\
 **Title:** [Seismologic Data Office Hours](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286504)\
-**Description:** Have a question about Ocean Data? Join us at the Data Help Desk for Ocean Data Office Hours!  Supported by the data team at BCO-DMO!\
+**Description:** Have a question about Ocean Data? Join us at the Open Science & Data Help Desk for Ocean Data Office Hours!  Supported by the data team at BCO-DMO!\
 **Location:** Open Science & Data Help Desk
 
 
