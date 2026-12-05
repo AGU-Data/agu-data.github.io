@@ -16,7 +16,7 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 | Time     | Presenter         | Title | Organization |  
 | ------------- | ------------- |------------- | ------------- | 
 |  **Mon 7 Dec**  |   |  |   | 
-| 14:00  | Shelley Stall | Global Data Resilience | AGU |  
+| 14:00  | Shelley Stall | [Global Data Resilience](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286499) | AGU |  
 | 14:30  | Stephen Moysey | [Hack the Earth: Build an Earth Science App at AGU!](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286280) | East Carolina University | 
 | 15:00  | Kyra Selina Hagge, Tour Leader | [Tour: Behind the Scenes - Scientific Publishing]( https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277573) | East Carolina University |  
 | **Tues 8 Dec** |   |  |   | 
@@ -69,13 +69,13 @@ The Open Science Pavilion at AGU26 is centered around the **[Open Science & Data
 ## Monday, 7 December
 **Date:** Monday, 7 December\
 **Time:** 14:00\
-**Title:** Global Data Resilience\
-**Description:** \
+**Title:** [Global Data Resilience](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286499)\
+**Description:**  Learn what AGU in collaboration with the global data community are doing to mitigate risks to data and data infrastructure.\
 **Presenter:** Shelley Stall, AGU
 
 **Date:** Monday, 7 December\
 **Time:** 14:30\
-**Title:** Hack the Earth: Build an Earth Science App at AGU\
+**Title:** [Hack the Earth: Build an Earth Science App at AGU](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286280)\
 **Description:** Learn about this hackathon happening during AGU where your imagination is the only limit to how we collect, analyze, or share earth and space science data!  Contribute your app to the community repository to get feedback and participate in the competition.
 Learn how to participate in Hack the Earth at this talk or stop by the help desk to learn more about how you can contribute to the hackathon.  More information is available at: [https://hackagu26.lovable.app/](https://hackagu26.lovable.app/) 
 \
