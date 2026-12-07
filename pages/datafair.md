@@ -24,6 +24,7 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 | 11:00  | Lindsay Platt | [Stengthening Open Water Science Through Community, Tools, and Training at CUAHSI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286166){:target="_blank"} | CUAHSI | 
 | 11:30  | Mike Mahoney | [USGS Modernized Water Data APIs](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286282){:target="_blank"} | USGS | 
 | 12:00  | Jeloska Chavez-Paredez | [Open Air Data from 4,150 m: Community Low-Cost PM2.5 Monitoring in El Alto, Bolivia](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286422){:target="_blank"} | Center for Open Science | 
+| 12:30  | Shah Selbe | [Challenges and Innovation Opportunities for Supporting Community Science with Data and Sensors](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286583){:target="_blank"} | FieldKit | 
 | 13:30  | Kate Wing | [Making data matter with data stewardship](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286445){:target="_blank"} | Intertidal Agency | 
 | 14:00  | Shelley Stall | [GeoFAIR and Oceans](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286498){:target="_blank"} | AGU |
 | 14:30  | Kostas Leptokaropoulos  | [AI-Assisted Scientific Computing and App Development with MATLAB](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286168){:target="_blank"}  | MathWorks | 
@@ -114,6 +115,12 @@ Learn how to participate in Hack the Earth at this talk or stop by the help desk
 **Title:** [Open Air Data from 4,150 m: Community Low-Cost PM2.5 Monitoring in El Alto, Bolivia](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286422){:target="_blank"}\
 **Description:** As far as I can tell, El Alto, Bolivia (about 4,150 m above sea level) has no open, individually queryable PM2.5 data. This talk presents a community-hosted campaign that used two low-cost sensors, an AirGradient O-1PST and an Atmotube PRO 2, at traffic, commercial and residential sites. I'll explain how we corrected the readings for altitude, why a cross-sensor correction trained at one site did not transfer to the others, and how local hosts kept the campaign going after institutional partners withdrew. I'll close with what this means for building open air quality data in a city with no public PM2.5 record, and how it connects to OpenAQ.\
 **Presenter:** Jeloska Chavez-Paredez, OpenAQ
+
+**Date:** Tuesday, 8 December\
+**Time:** 12:30\
+**Title:** [Challenges and Innovation Opportunities for Supporting Community Science with Data and Sensors}(https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286583){:target="_blank"}\
+**Description:** Discuss the lessons learned and the challenges faced in developing and manufacturing an open source environmental monitoring software and hardware solutions. Talk about what this journey looks like through the experiences of FieldKit working to expand science to community end users and the lessons that you can learn from our efforts.\
+**Presenter:** Shah Selbe, FieldKit
 
 **Date:** Tuesday, 8 December\
 **Time:** 13:30\
