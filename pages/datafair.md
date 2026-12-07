@@ -118,7 +118,7 @@ Learn how to participate in Hack the Earth at this talk or stop by the help desk
 
 **Date:** Tuesday, 8 December\
 **Time:** 12:30\
-**Title:** [Challenges and Innovation Opportunities for Supporting Community Science with Data and Sensors}(https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286583){:target="_blank"}\
+**Title:** [Challenges and Innovation Opportunities for Supporting Community Science with Data and Sensors](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286583){:target="_blank"}\
 **Description:** Discuss the lessons learned and the challenges faced in developing and manufacturing an open source environmental monitoring software and hardware solutions. Talk about what this journey looks like through the experiences of FieldKit working to expand science to community end users and the lessons that you can learn from our efforts.\
 **Presenter:** Shah Selbe, FieldKit
 
