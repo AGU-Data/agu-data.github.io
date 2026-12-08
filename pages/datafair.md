@@ -84,7 +84,7 @@ Learn how to participate in Hack the Earth at this talk or stop by the help desk
 
 **Date:** Monday, 7 December\
 **Time:** 15:00\
-**Title:** [Tour: Behind the Scenes - Scientific Publishing](https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277573){:target="_blank"}\
+**Title:** [Tour: Behind the Scenes - Scientific Publishing](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286164){:target="_blank"}\
 **Description:** Have you wondered what is behind a successful journal submission? Have you published, but not strategically? Would you benefit from knowing a few extra tips on how to get your research out into the world, straight from the publishers? Then this tour is for you! We will visit various journals' booths to ask in-depth questions around scientific publishing. Join us, all career levels are welcome and will leave with new information.
 **For the full schedule of exhibit hall tours or to sign up for one to help us plan, visit [https://tours.agustars.org/](https://tours.agustars.org/)**\
 **Tour Leader:** Kyra Selina Hagge, East Carolina University/University of North Carolina Wilmington
