@@ -18,7 +18,7 @@ Returning for AGU26: Sign up for expert-guided tours of the AGU26 Exhibit Hall.
 |  **Mon 7 Dec**  |   |  |   | 
 | 14:00  | Shelley Stall | [Global Data Resilience](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286499){:target="_blank"} | AGU |  
 | 14:30  | Stephen Moysey | [Hack the Earth: Build an Earth Science App at AGU!](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286280){:target="_blank"} | East Carolina University | 
-| 15:00  | Kyra Selina Hagge, Tour Leader | [Tour: Behind the Scenes - Scientific Publishing]( https://agu.confex.com/agu/agu25/meetingapp.cgi/Session/277573){:target="_blank"} | East Carolina University |  
+| 15:00  | Kyra Selina Hagge, Tour Leader | [Tour: Behind the Scenes - Scientific Publishing](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286164){:target="_blank"} | East Carolina University |  
 | **Tues 8 Dec** |   |  |   | 
 | 10:30  | Peter Marchetto, Tour Leader | [Tour: Environmental Sensing Systems](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286165){:target="_blank"} | FieldKit | 
 | 11:00  | Lindsay Platt | [Stengthening Open Water Science Through Community, Tools, and Training at CUAHSI](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/286166){:target="_blank"} | CUAHSI | 
